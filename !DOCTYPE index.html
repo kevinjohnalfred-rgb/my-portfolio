@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin John | Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #1A0B2E; /* Deep Midnight Purple */
+            --card-bg: #251442; /* Dark Plum Card */
+            --accent-gold: #E1BEE7; /* Soft Lavender for contrast */
+            --text-bright: #F3E5F5;
+            --spotify-green: #1DB954;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-dark); 
+            color: var(--text-bright); 
+            margin: 0; 
+            line-height: 1.7; 
+        }
+        
+        header { 
+            height: 45vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            background: linear-gradient(180deg, #120621 0%, #1A0B2E 100%);
+            padding: 20px; 
+            border-bottom: 1px solid rgba(225, 190, 231, 0.1);
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 3.8rem; margin: 0; color: var(--accent-gold); letter-spacing: -1px; }
+        .subtitle { font-size: 1rem; letter-spacing: 4px; text-transform: uppercase; font-weight: 500; color: #B39DDB; margin-top: 10px; }
+        
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        
+        section { margin-bottom: 60px; }
+        h2 { font-family: 'Playfair Display', serif; color: var(--accent-gold); font-size: 2rem; margin-bottom: 30px; display: flex; align-items: center; }
+        h2::after { content: ""; flex: 1; height: 1px; background: rgba(225, 190, 231, 0.2); margin-left: 20px; }
+
+        .glass-card { 
+            background: var(--card-bg); 
+            padding: 35px; 
+            border-radius: 20px; 
+            border: 1px solid rgba(225, 190, 231, 0.1);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .podcast-box { 
+            background: linear-gradient(145deg, #311B92, #1A0B2E);
+            padding: 40px; 
+            border-radius: 24px; 
+            text-align: center;
+            border: 1px solid rgba(225, 190, 231, 0.2);
+        }
+
+        .cert-item { 
+            margin-bottom: 20px; 
+            padding-bottom: 20px; 
+            border-bottom: 1px solid rgba(225, 190, 231, 0.1); 
+        }
+        .cert-item:last-child { border: none; }
+        .cert-item strong { color: var(--accent-gold); font-size: 1.1rem; display: block; }
+        .cert-item span { font-size: 0.9rem; color: #B39DDB; }
+
+        .btn { 
+            display: inline-block; 
+            background: var(--spotify-green); 
+            color: #fff; 
+            padding: 14px 35px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: 600; 
+            margin-top: 20px; 
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(29, 185, 84, 0.2);
+        }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 25px rgba(29, 185, 84, 0.3); }
+
+        .edu-item { margin-bottom: 25px; }
+        .edu-item b { color: var(--accent-gold); }
+
+        footer { 
+            background: #120621; 
+            padding: 80px 20px; 
+            text-align: center; 
+            border-top: 1px solid rgba(225, 190, 231, 0.1);
+        }
+        footer p { opacity: 0.8; font-size: 0.95rem; }
+        .contact-link { color: var(--accent-gold); text-decoration: none; font-weight: 500; border-bottom: 1px solid transparent; transition: 0.3s; }
+        .contact-link:hover { border-bottom: 1px solid var(--accent-gold); }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kevin John Alfred </h1>
+    <div class="subtitle">M.Sc Counselling & Psychotherapy | Podcaster</div>
+</header>
+
+<div class="container">
+    <section>
+        <h2>The Journey</h2>
+        <div class="glass-card">
+            <p>I am a Psychology graduate with a genuine curiosity about how people think, feel, and make sense of difficult experiences. My focus is on mental wellness, emotional resilience, and therapeutic approaches as I transition into my career as a counseling psychologist. I lean into empathy to ensure that every individual I work with feels truly heard.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Certifications</h2>
+        <div class="glass-card">
+            <div class="cert-item">
+                <strong>Counsellor Training Program (Unit 1)</strong>
+                <span>Anugraha Institute For Counselling & Research</span>
+            </div>
+            <div class="cert-item">
+                <strong>Expressive Arts Therapy Part 1 (2025)</strong>
+                <span>Anugraha Institute For Counselling & Research</span>
+            </div>
+            <div class="cert-item">
+                <strong>Expressive Arts Therapy Part 2 (2026)</strong>
+                <span>Anugraha Institute For Counselling & Research</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Podcast: Unravel by Kevin</h2>
+        <div class="podcast-box">
+            <p style="font-size: 1.2rem; margin-bottom: 10px;">Exploring big questions, movie talks, self-growth, and daily struggles.</p>
+            <p style="opacity: 0.8; font-style: italic; margin-bottom: 25px;">Delivered with "konjo humour," honesty, and a little overthinking.</p>
+            <a href="https://open.spotify.com/show/0RYjgs3coz7ZBBV3QpA8X4?si=7650f70070a6413c" class="btn">Listen on Spotify</a>
+        </div>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <div class="glass-card">
+            <div class="edu-item">
+                <b>Community Service Chair (Rotaract Club of Coimbatore Cosmos)</b><br>
+                Led "Kannudi Pesuvom," focusing on community connection and awareness (2024–2025).
+            </div>
+            <div class="edu-item">
+                <b>Intern | mNemonics Learning Centre</b><br>
+                Supported children with dyslexia, ADHD, and autism spectrum conditions.
+            </div>
+            <div class="edu-item">
+                <b>Clinical Intern | Naveen Hospital</b><br>
+                Completed clinical training in Coimbatore (November 2025).
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="edu-item"><b>M.Sc, Counselling & Psychotherapy</b> | Anugraha Institute of Social Sciences </div>
+        <div class="edu-item"><b>P.G Diploma in Expressive Arts Therapy</b> | Madurai Kamaraj University </div>
+        <div class="edu-item"><b>B.Sc, Psychology</b> | Sri Krishna Adithya College of Arts and Science </div>
+    </section>
+</div>
+
+<footer>
+    <h2 style="justify-content: center; border: none;">Let's Connect</h2>
+    <p>I am seeking mentorship in counseling psychology, particularly with adolescents and families.</p>
+    <div style="margin-top: 30px;">
+        <a href="mailto:kevinjohnalfred@gmail.com" class="contact-link">kevinjohnalfred@gmail.com</a> | 
+        <span style="color: var(--accent-gold);">9487979552</span> | 
+        <a href="https://www.linkedin.com/in/kevinjohnalfred" class="contact-link">LinkedIn</a>
+    </div>
+</footer>
+
+</body>
+</html>
